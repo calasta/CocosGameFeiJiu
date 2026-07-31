@@ -1,0 +1,20 @@
+{
+  "ver": "1.1.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "b87ffdac-0b35-40df-aac3-f13192898e2f",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "compressionType": {
+      "android": "merge_all_json",
+      "wechatgame": "merge_all_json",
+      "web-desktop": "merge_all_json"
+    },
+    "isRemoteBundle": {
+      "wechatgame": true,
+      "web-desktop": true
+    },
+    "isBundle": true
+  }
+}

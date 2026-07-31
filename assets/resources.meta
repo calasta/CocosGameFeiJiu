@@ -1,0 +1,21 @@
+{
+  "ver": "1.1.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "48b2f6d5-a11a-4a26-b008-f719c6a51ccd",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "isBundle": true,
+    "bundleName": "resources",
+    "compressionType": {
+      "android": "merge_all_json",
+      "wechatgame": "subpackage"
+    },
+    "isRemoteBundle": {
+      "vivo-mini-game": false,
+      "wechatgame": false
+    },
+    "priority": 8
+  }
+}
